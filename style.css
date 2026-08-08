@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7;
+    font-family: Arial, sans-serif;
+}
+#game-container {
+    width: min(900px, 95vw);
+}
+#game{
+    position:relative;
+    width:100%;
+    height:300px;
+    border-bottom: 1px solid #535353;
+    background: white;
+    overflow:hidden;
+}
+#dino {
+    position: absolute;
+    left: 80px;
+    bottom: 2px;
+    width: 44px;
+    height: 50px;
+    border: 2px solid white;
+    background: #333;
+    z-index:2;
+}
+#cactus {
+    position: absolute;
+    right: 20px;
+    bottom : 2px;
+    width: 30px;
+    height: 60px;
+    border: 2px solid white;
+    background: #333;
+    z-index:2;
+}
+#ground {
+    position: absolute;
+    left: 0;
+    bottom: 8px;
+    width: 100%;
+    height: 2px;
+    background: #535353;
+    z-index:1;
+}
+#game-over {
+    display:none;
+}
